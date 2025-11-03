@@ -15,8 +15,9 @@
 
 ## More about the project
 
-- Rainsmore Workshop 2022: <https://www.rainsmoreird.com/?lang=en>
-- Rainsmore Repositories: <https://github.com/rainsmore?tab=repositories>
+- Rainsmore [Website](https://rainsmore.github.io/en/)
+- Rainsmore [Github](https://github.com/rainsmore)
+- Rainsmore Workshop [2022](https://www.rainsmoreird.com/?lang=en)
 
 <p align="center"> 
 :cloud_with_rain: - :cloud_with_lightning_and_rain: - :sun_behind_rain_cloud: - :partly_sunny: - :seedling: - 🍃 - 🛰️ - 📡 - 🌍 - 🌎 
@@ -24,6 +25,6 @@
  
 ##
 <div>
-  <a href = "mailto:rainsmore.ird@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href = "mailto:marielle.gosset@ird.fr"><img src="https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   
 </div>
